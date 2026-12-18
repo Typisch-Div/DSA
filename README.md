@@ -101,6 +101,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Typisch-Div/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Typisch-Div/DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Typisch-Div/DSA/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/Typisch-Div/DSA/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Typisch-Div/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/Typisch-Div/DSA/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Typisch-Div/DSA/tree/master/0451-sort-characters-by-frequency) |
@@ -710,6 +711,7 @@
 | [0231-power-of-two](https://github.com/Typisch-Div/DSA/tree/master/0231-power-of-two) |
 | [0343-integer-break](https://github.com/Typisch-Div/DSA/tree/master/0343-integer-break) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Typisch-Div/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+| [0412-fizz-buzz](https://github.com/Typisch-Div/DSA/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/Typisch-Div/DSA/tree/master/0507-perfect-number) |
 | [0523-continuous-subarray-sum](https://github.com/Typisch-Div/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0670-maximum-swap](https://github.com/Typisch-Div/DSA/tree/master/0670-maximum-swap) |
@@ -910,6 +912,7 @@
 |  |
 | ------- |
 | [0068-text-justification](https://github.com/Typisch-Div/DSA/tree/master/0068-text-justification) |
+| [0412-fizz-buzz](https://github.com/Typisch-Div/DSA/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/Typisch-Div/DSA/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/Typisch-Div/DSA/tree/master/0832-flipping-an-image) |
 | [1094-car-pooling](https://github.com/Typisch-Div/DSA/tree/master/1094-car-pooling) |
